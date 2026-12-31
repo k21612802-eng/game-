@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamer | دنیای بازی</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d7ad52;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f1e8;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+header{position:sticky;top:0;background:#090909ed;border-bottom:1px solid #3b2d12;z-index:5}
+.nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:25px;font-weight:900;color:var(--gold);letter-spacing:1px}
+nav{display:flex;gap:20px;flex-wrap:wrap}a{color:#eee;text-decoration:none}a:hover{color:var(--gold)}
+.hero{max-width:1100px;margin:36px auto 20px;padding:60px 24px;border:1px solid #5c451b;border-radius:22px;background:radial-gradient(ellipse at 80% 20%,#49350f 0,transparent 42%),linear-gradient(135deg,#1b1b1b,#090909);text-align:center}
+.eyebrow{color:var(--gold);font-weight:bold}.hero h1{font-size:clamp(34px,7vw,64px);margin:8px 0;color:#fff}.hero p{color:#c7c1b5;max-width:620px;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--gold);color:#15110a;padding:11px 22px;border-radius:10px;font-weight:bold;border:0;cursor:pointer}.btn:hover{background:#f0ca73;color:#15110a}
+.wrap{max-width:1100px;margin:38px auto;padding:0 22px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.section-head h2{color:var(--gold);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid #302719;border-radius:16px;padding:20px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.art{height:115px;border-radius:12px;display:grid;place-items:center;font-size:45px;background:linear-gradient(135deg,#33260e,#17130b);margin-bottom:12px}
+.card h3{margin:4px 0;color:#f6d58b}.card p{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.tag{display:inline-block;color:var(--gold);border:1px solid #66501e;border-radius:30px;padding:2px 10px;font-size:12px}
+.notice{border-right:3px solid var(--gold);padding:12px 16px;background:#15120c;color:#d7d0c2;border-radius:8px}
+footer{text-align:center;color:#888;border-top:1px solid #302719;padding:24px;margin-top:45px;font-size:13px}
+#search{background:#111;border:1px solid #59451c;color:#fff;padding:10px 14px;border-radius:10px;width:min(100%,280px);font:inherit}
+@media(max-width:600px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{margin:20px 14px;padding:42px 16px}.wrap{padding:0 14px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">✦ GAMER</div><nav><a href="#home">خانه</a><a href="#games">بازی‌ها</a><a href="#account">پروفایل</a><a href="#chat">چت</a><a href="#ranking">امتیازها</a><a href="#about">درباره سایت</a></nav></div></header>
+<main>
+<section class="hero" id="home">
+<div class="eyebrow">به دنیای گیمرها خوش آمدی</div>
+<h1>بازی کن؛ کشف کن؛ لذت ببر!</h1>
+<p>در Gamer دنیای بازی‌ها را کشف کن؛ معرفی بازی، پیشنهادهای تازه و مطالب گیمینگ، با ظاهری مشکی و طلایی و کاملاً رایگان.</p>
+<a class="btn" href="#games">دیدن بازی‌ها</a>
+</section>
+<section class="wrap" id="games">
+<div class="section-head"><h2>بخش‌های گیمینگ</h2><input id="search" type="search" placeholder="جست‌وجوی بخش..." aria-label="جست‌وجوی بخش"></div>
+<div class="grid" id="cards">
+<article class="card" data-name="اکشن ماجراجویی"><div class="art">⚔️</div><span class="tag">هیجان</span><h3>اکشن و ماجراجویی</h3><p>با قهرمان‌ها همراه شو و دنیاهای تازه را کشف کن.</p><a class="btn" href="#about">بیشتر بدان</a></article>
+<article class="card" data-name="مسابقه رانندگی"><div class="art">🏎️</div><span class="tag">سرعت</span><h3>مسابقه و رانندگی</h3><p>مسیرهای جذاب، ماشین‌های متنوع و رقابت دوستانه.</p><a class="btn" href="#about">بیشتر بدان</a></article>
+<article class="card" data-name="استراتژی فکری"><div class="art">♟️</div><span class="tag">فکر و تمرکز</span><h3>استراتژی و فکری</h3><p>برنامه‌ریزی کن، تصمیم بگیر و مهارتت را تقویت کن.</p><a class="btn" href="#about">بیشتر بدان</a></article>
+<article class="card" data-name="بازی آنلاین گروهی"><div class="art">🎮</div><span class="tag">چندنفره</span><h3>بازی‌های گروهی</h3><p>با دوستانت بازی کن و لحظه‌های سرگرم‌کننده بساز.</p><a class="btn" href="#about">بیشتر بدان</a></article>
+</div>
+<p class="notice" style="margin-top:22px">تمام بخش‌های این قالب رایگان هستند. این نسخه نمایشی است و هنوز حساب کاربری، چت آنلاین یا فهرست دانلود واقعی ندارد.</p>
+</section>
+<section class="wrap" id="account">
+<h2 style="color:var(--gold)">پروفایل گیمر</h2>
+<div class="card">
+<p>برای ساخت پروفایل نمایشی، یک نام کاربری انتخاب کن. این نسخه رمز عبور نمی‌گیرد.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<input id="nickname" type="text" maxlength="20" placeholder="نام کاربری" style="background:#111;border:1px solid #59451c;color:#fff;padding:10px 14px;border-radius:10px;font:inherit">
+<button class="btn" id="saveProfile">ذخیره پروفایل</button>
+</div>
+<p id="profileStatus" aria-live="polite">هنوز پروفایلی ساخته نشده است.</p>
+</div>
+</section>
+<section class="wrap" id="chat">
+<h2 style="color:var(--gold)">اتاق گفت‌وگوی نمایشی</h2>
+<div class="card">
+<p class="notice">این چت فعلاً فقط روی همین دستگاه و در همین مرورگر کار می‌کند؛ پیام‌ها برای دیگران ارسال نمی‌شوند.</p>
+<div id="messages" aria-live="polite" style="min-height:90px;max-height:220px;overflow:auto;margin:12px 0">
+<p style="color:#aaa">به اتاق گفت‌وگوی Gamer خوش آمدی! پیام آزمایشی خودت را بنویس.</p>
+</div>
+<form id="chatForm" style="display:flex;gap:10px;flex-wrap:wrap">
+<input id="chatInput" maxlength="240" required placeholder="پیامت را بنویس..." style="flex:1;min-width:180px;background:#111;border:1px solid #59451c;color:#fff;padding:10px 14px;border-radius:10px;font:inherit">
+<button class="btn" type="submit">ارسال پیام</button>
+</form>
+</div>
+</section>
+<section class="wrap" id="ranking">
+<h2 style="color:var(--gold)">جدول امتیاز گیمرها</h2>
+<div class="card">
+<p>جدول نمونه برای نمایش ظاهر رتبه‌بندی؛ امتیازها واقعی نیستند.</p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;text-align:right">
+<thead><tr style="color:var(--gold)"><th style="padding:9px">رتبه</th><th>گیمر</th><th>امتیاز</th></tr></thead>
+<tbody><tr><td style="padding:9px">۱</td><td>GoldPlayer</td><td>۹۸۰</td></tr><tr><td style="padding:9px">۲</td><td>NightGamer</td><td>۸۶۰</td></tr><tr><td style="padding:9px">۳</td><td>ProStar</td><td>۷۴۰</td></tr></tbody>
+</table></div>
+</div>
+</section>
+<section class="wrap" id="about"><h2 style="color:var(--gold)">درباره Gamer</h2><div class="card"><p>Gamer یک قالب ساده برای معرفی بازی‌ها و محتوای گیمینگ است. می‌توانی نام بازی‌ها، توضیحات و لینک‌های مجاز را بعداً به آن اضافه کنی.</p><p>ساخته‌شده برای طرفداران بازی؛ با طراحی لوکس مشکی و طلایی.</p></div></section>
+</main>
+<footer>© 2026 Gamer — ساخته‌شده برای سرگرمی</footer>
+<script>
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();document.querySelectorAll('#cards .card').forEach(c=>{c.style.display=c.dataset.name.toLowerCase().includes(q)?'block':'none'})});
+
+const nickname = document.getElementById('nickname');
+const profileStatus = document.getElementById('profileStatus');
+const savedName = localStorage.getItem('gamerNickname');
+if (savedName) { nickname.value = savedName; profileStatus.textContent = 'پروفایل این دستگاه: ' + savedName; }
+
+document.getElementById('saveProfile').addEventListener('click', () => {
+  const name = nickname.value.trim();
+  if (!name) { profileStatus.textContent = 'لطفاً یک نام کاربری وارد کن.'; return; }
+  localStorage.setItem('gamerNickname', name);
+  profileStatus.textContent = 'پروفایل نمایشی ' + name + ' روی این دستگاه ذخیره شد.';
+});
+
+document.getElementById('chatForm').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const input = document.getElementById('chatInput');
+  const message = input.value.trim();
+  if (!message) return;
+  const name = localStorage.getItem('gamerNickname') || 'گیمر مهمان';
+  const p = document.createElement('p');
+  p.style.cssText = 'background:#201a0d;border:1px solid #59451c;border-radius:9px;padding:8px 12px;margin:8px 0;overflow-wrap:anywhere';
+  const strong = document.createElement('strong');
+  strong.style.color = '#f0ca73';
+  strong.textContent = name + ': ';
+  p.appendChild(strong);
+  p.appendChild(document.createTextNode(message));
+  document.getElementById('messages').appendChild(p);
+  input.value = '';
+});
+</script>
+</body></html>
